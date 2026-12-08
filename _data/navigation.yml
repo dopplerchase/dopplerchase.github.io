@@ -1,9 +1,13 @@
 main:
+  - title: "Research"
+    url: /research-background/
+  - title: "The Chase Lab"
+    url: /chase-lab/
+  - title: "Teaching"
+    url: /teaching/
+  - title: "Imber"
+    url: /imber/
   - title: "About"
     url: /about/
   - title: "CV"
     url: /assets/docs/RandyChase_CV_long.pdf
-  - title: "Current Research"
-    url: /current-research/
-  - title: "Past Research"
-    url: /past-research/
