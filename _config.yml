@@ -13,43 +13,49 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Dr. Randy Chase's Webpage
-email: randy.chase@colostate.edu
+title: Randy Chase
+email: chase.370@osu.edu
+url: "https://dopplerchase.github.io"
+baseurl: ""
 description: >- # this means to ignore newlines until "baseurl:"
-  This is a personal webpage to dicuss the various research activities I am involved in. 
+  Personal site: atmospheric science, radar and satellite meteorology, and machine learning for weather forecasting.
 twitter_username: dopplerchase
 github_username: dopplerchase
 minimal_mistakes_skin: default
 search: true
+search_full_content: true
+lunr:
+  search_within_pages: true
 
 # Build settings
 markdown: kramdown
 remote_theme: mmistakes/minimal-mistakes
 # Outputting
 permalink: /:categories/:title/
-paginate: 5 # amount of posts to show
-paginate_path: /page:num/
-timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: America/New_York
 
 include:
   - _pages
 
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+# Keep theme demos and local development files out of the published site.
+exclude:
+  - _posts
+  - _pages/category-archive.md
+  - _pages/tag-archive.md
+  - _pages/year-archive.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - tests
+  - scripts
+  - assets/docs/~$ndyChase_CV_long.docx
 
 # Plugins (previously gems:)
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
+  - jekyll-redirect-from
   - jekyll-gist
   - jekyll-feed
   - jemoji
@@ -58,7 +64,7 @@ plugins:
 author:
   name   : "Randy Chase"
   avatar : "/assets/images/chase_head.jpg"
-  bio    : "Atmospheric Data Scientist @ Tomorrow.io"
+  bio    : "Atmospheric Data Scientist @ Tomorrow.io. Joining the Department of Geography at The Ohio State University in January 2027."
   links:
     - label: "CV"
       icon: "fas fa-fw fa-book"
@@ -70,7 +76,7 @@ author:
       icon: "fab fa-fw fa-github"
       url: "https://github.com/dopplerchase"
     - label: "Google Scholar"
-      icon: "fab fa-fw fa-google"
+      icon: "fas fa-fw fa-graduation-cap"
       url: "https://scholar.google.com/citations?user=65CXtA4AAAAJ&hl=en"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
@@ -78,8 +84,8 @@ author:
 
 footer:
   links:
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
+    - label: "Bluesky"
+      icon: "fas fa-fw fa-cloud"
       url: "https://bsky.app/profile/dopplerchase.bsky.social"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
@@ -103,7 +109,7 @@ defaults:
       type: pages
     values:
       layout: single
-      author_profile: true
+      author_profile: false
 
 category_archive:
   type: liquid
